@@ -22,6 +22,22 @@ These scope limits are the terms Tymofii Pidlisnyi agreed to when this
 result was recorded ([a2aproject/A2A#2028, issuecomment-6148659932](https://github.com/a2aproject/A2A/issues/2028#issuecomment-6148659932)),
 and are restated here rather than widened.
 
+## Vector version notice
+
+The results below were obtained against the `sig_version` 3 vectors as
+they existed before 12 October 2026. On that date, VAID's
+`docs/a2a/v1/vectors` were regenerated from `sig_version` 3 to
+`sig_version` 4 (`vaid` commit `7611e97`). The files now in
+[`vectors/`](vectors/) in this repository are copies of that
+regenerated `sig_version` 4 set, not the `sig_version` 3 bytes this
+result was run against.
+
+The historical result below is unchanged and still valid: it verified
+real `sig_version` 3 vectors at the time. It does not cover
+`sig_version` 4. The original `sig_version` 3 vectors are recoverable
+from the VAID repository at the commit before the regeneration,
+[`0a587fe`](https://github.com/solara-associates/vaid/tree/0a587fe/docs/a2a/v1/vectors).
+
 ## Result
 
 12/12 on the `sig_version` 3 vector set (VAID A2A extension 0.1.1), of
